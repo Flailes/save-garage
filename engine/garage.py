@@ -100,7 +100,7 @@ CHECKED BEFORE AND AFTER (refused with FeatureError, nothing written)
     column lengths, one property_storage / property_storage_impound / vehicle_storage_exclusive), or an owned property's
     rows don't match its known layout. inventory_damaged: a Guid used twice, Items not listing each row once, a parent
     index that dangles, a ParentGuids entry without a child (a long Items array is large, not damaged). item_limit:
-    Items would pass money.ITEM_MAX as guns.py and items.py keep it (4,422), or, with a money.py that has no ITEM_MAX,
+    Items would pass money.ITEM_MAX as guns.py and items.py keep it (5,198), or, with a money.py that has no ITEM_MAX,
     4,095 less the 300 kept free. vehicle_limit: more than 40 vehicles (the phone lists 40). no_free_spot, spot_taken, bad_spot,
     not_owned: the spot asked for. experimental_only: a story safehouse, story property, impound lot, unavailable
     garage or ambient spot without "experimental": true. unknown_model, unknown_property, no_edition_car, no_donor,
